@@ -515,5 +515,5 @@ Adaptive density control in 3D Gaussian Splatting (3DGS) allocates scene capacit
 While current feed-forward Gaussian splatting models achieve great visual quality given sparse-view images, their ability to accurately represent the scene's underlying geometry is underexplored, especially for unbounded outdoor scenes. To enable feed-forward Gaussian splatting models to achieve geometric accuracy, we introduce an edge-aware normal consistency loss that successfully supervises our encoder to predict Gaussians aligned to the scene's surfaces. For efficient training, we propose a fine-tuning strategy that leverages an encoder trained for photometric losses to work with new decoders specialized for geometric accuracy via a 3D smoothing filter. Moreover, our filter has ties to signal processing and projective camera models, ensuring greater visual quality when rendering at higher sampling rates. Our evaluation across several outdoor-scene datasets and ground-truth point clouds demonstrates that our method achieves state-of-the-art geometric accuracy by training solely on color images with direct photometric supervision and geometric self-supervision. Code is available at https://github.com/blancocd/GAFFGSUS
 
 
-_Last updated: 2026-12-19 17:56 (KST)_
+_Last updated: 2026-12-20 18:03 (KST)_
 <!-- PAPERS-END -->
